@@ -89,6 +89,27 @@
           }
         }
       ]
+    },
+	{
+      "name": "BH Christmas",
+      "bundleIdentifier": "hu.brighthills.bhChristmas",
+      "marketplaceID": "6846049548",
+      "developerName": "BrightHills Kft.",
+      "localizedDescription": "BH Christmas event app for BrightHills employees.",
+      "iconURL": "https://bh-x7k29qa81m-c88c32.gitlab.io/icon.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "4",
+          "date": "2026-12-15",
+          "downloadURL": "https://bh-x7k29qa81m-c88c32.gitlab.io/bhchristmas-1.0/manifest.json",
+          "size": 20999660
+        }
+      ]
     }
   ],
   "news": []
